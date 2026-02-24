@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZEN Studio</title>
+
+  <!-- Fonts (premium / editorial) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="#top" aria-label="ZEN Home">ZEN</a>
+
+      <nav class="header__actions" aria-label="Primary navigation">
+        <a class="btn btn--outline" href="#contact">CONTACT</a>
+        <a class="btn btn--primary" href="#booking">BOOK</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__grid">
+
+      <div class="hero__left">
+        <p class="kicker">ZEN PILATES STUDIO</p>
+
+        <h1>BODY. MIND. BALANCE.</h1>
+
+        <p class="lead">
+          Reformer and mat pilates designed to refine alignment, build strength,
+          and elevate everyday performance.
+        </p>
+
+        <p class="muted">
+          Intentional movement in a calm, minimal space — where physical power meets
+          mental clarity.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#booking">BOOK A CLASS</a>
+          <a class="btn btn--blue" href="#program">OUR OFFERS</a>
+        </div>
+      </div>
+
+      <!-- HERO image -->
+      <div class="hero__right"
+           style="--hero-image:url('./assets/prva.webp');"
+           aria-label="ZEN hero image">
+        <div class="hero__words" aria-hidden="true">
+          <span class="word">movement</span>
+          <span class="word">power</span>
+          <span class="word">strength</span>
+          <span class="word">café</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3 COLUMNS -->
+  <section class="cards" id="program">
+    <div class="cards__grid">
+
+      <article class="card">
+        <h2>COURSES</h2>
+        <p>
+          Reformer and mat sessions crafted to improve mobility, stability and control —
+          for a stronger, more aligned body.
+        </p>
+
+        <div class="media">
+          <img src="./assets/cours.webp" alt="Courses at ZEN Studio" />
+        </div>
+
+        <a class="btn btn--primary" href="#booking">DISCOVER</a>
+      </article>
+
+      <article class="card">
+        <h2>SOINS</h2>
+        <p>
+          Deep relaxation rituals designed for a full reset — body, mind and nervous system —
+          in a calm, refined atmosphere.
+        </p>
+
+        <div class="media">
+          <img src="./assets/soins.webp" alt="Soins at ZEN Studio" />
+        </div>
+
+        <a class="btn btn--primary" href="#booking">DISCOVER</a>
+      </article>
+
+      <article class="card">
+        <h2>CAFÉ</h2>
+        <p>
+          The ZEN corner — a curated place for pause, connection and a mindful drink
+          after your session.
+        </p>
+
+        <div class="media">
+          <img src="./assets/cafe.webp" alt="Café at ZEN Studio" />
+        </div>
+
+        <a class="btn btn--primary" href="#booking">DISCOVER</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- MEMBERSHIPS -->
+  <section class="section" id="booking">
+    <div class="section__inner">
+      <h3>MEMBERSHIPS</h3>
+      <p class="muted">
+        Explore our packages and find what fits your routine. We’ll take care of the rest.
+      </p>
+
+      <!-- kasnije možeš staviti pravi link (PDF, Calendly, Mindbody, WhatsApp...) -->
+      <a class="btn btn--blue" href="#" aria-label="Open brochure">OPEN BROCHURE</a>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="footer__inner">
+      <div>
+        <p class="footer__title">ZEN Studio</p>
+        <p class="muted">BODY • MIND • BALANCE — pilates.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#top">HOME</a>
+        <a href="#program">CLASSES</a>
+        <a href="#booking">BOOK</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
